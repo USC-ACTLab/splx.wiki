@@ -1,6 +1,6 @@
 # Project Development Practices
 ## Issue Tracking
-1. An issue is opened for each new feature request, or a bug fix request **with no assignees**. (label feature reqeusts as _enhancement_, and bugs as _bug_)
+1. An issue is opened for each new feature request, or a bug fix request **with no assignees**. (label feature reqeusts as _enhancement_, and bugs as _bug_) Mark urgent issues with "help wanted". Mark issues that are easy and can be done by new people with "good first issue".
 2. A discussion starts under the issue to assess if the issue is legit. (mark as _invalid_ if issue is not legit)
 3. Anyone can work on an issue that is legit.
 
